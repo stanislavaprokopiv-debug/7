@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Анімації та трансформації у вебдизайні</title>
+
+    <meta name="description"
+          content="Сайт про CSS-анімації, трансформації, градієнти, тіні та hover-ефекти.">
+
+    <meta name="author" content="Прокопів Станіслав">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="site-header" id="top">
+
+    <div class="header-container">
+
+        <div class="logo">
+            CSS Effects
+        </div>
+
+        <nav aria-label="Головне меню сайту">
+            <ul class="nav-menu">
+                <li><a href="#about">Про анімації</a></li>
+                <li><a href="#effects">Ефекти</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+                <li><a href="#transforms">Трансформації</a></li>
+                <li><a href="#feedback">Відгук</a></li>
+            </ul>
+        </nav>
+
+    </div>
+
+</header>
+
+
+<main id="main-content">
+
+    <!-- HERO -->
+
+    <section id="about" class="hero-section">
+
+        <div class="container">
+
+            <h1>Анімації та трансформації у вебдизайні</h1>
+
+            <img
+                src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1000&q=80"
+                alt="Сучасний цифровий інтерфейс"
+                class="main-image"
+            >
+
+            <p class="intro">
+                Сучасний CSS дозволяє створювати красиві градієнти,
+                тіні, плавні переходи та інтерактивні ефекти.
+            </p>
+
+            <a href="#effects" class="hero-button">
+                Дізнатися більше
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ЕФЕКТИ -->
+
+    <section id="effects" class="section section-alt">
+
+        <div class="container">
+
+            <h2>Основні CSS-ефекти</h2>
+
+            <div class="cards">
+
+                <article class="card">
+
+                    <span class="badge">CSS</span>
+
+                    <h3>Градієнти</h3>
+
+                    <p>
+                        Linear-gradient та radial-gradient дозволяють
+                        створювати плавні переходи між кольорами.
+                    </p>
+
+                </article>
+
+
+                <article class="card">
+
+                    <h3>Тіні</h3>
+
+                    <p>
+                        Box-shadow та text-shadow додають елементам
+                        об'єм, глибину та виразність.
+                    </p>
+
+                </article>
+
+
+                <article class="card">
+
+                    <h3>Переходи</h3>
+
+                    <p>
+                        Transition робить зміну властивостей плавною
+                        під час наведення курсору.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ГАЛЕРЕЯ -->
+
+    <section id="gallery" class="section">
+
+        <div class="container">
+
+            <h2>Галерея ефектів</h2>
+
+            <div class="grid-gallery">
+
+                <article class="gallery-item">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=80"
+                        alt="Комп'ютерний екран"
+                    >
+
+                    <p>Цифровий дизайн</p>
+
+                </article>
+
+
+                <article class="gallery-item">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=800&q=80"
+                        alt="Технології та цифрові ефекти"
+                    >
+
+                    <p>Сучасні технології</p>
+
+                </article>
+
+
+                <article class="gallery-item">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=800&q=80"
+                        alt="Дизайн інтерфейсу"
+                    >
+
+                    <p>Вебдизайн</p>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ТРАНСФОРМАЦІЇ -->
+
+    <section id="transforms" class="section section-alt">
+
+        <div class="container">
+
+            <h2>CSS-трансформації</h2>
+
+            <p>
+                CSS transform дозволяє змінювати положення, розмір
+                та нахил елементів без зміни структури сторінки.
+            </p>
+
+            <div class="transform-demo">
+
+                <div class="transform-box">
+                    Наведи на мене
+                </div>
+
+                <div class="transform-box second-box">
+                    Scale
+                </div>
+
+                <div class="transform-box third-box">
+                    Rotate
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ТАБЛИЦЯ -->
+
+    <section class="section">
+
+        <div class="container">
+
+            <h2>Основні властивості</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Властивість</th>
+                        <th>Призначення</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>linear-gradient</td>
+                        <td>Створення лінійного градієнта</td>
+                    </tr>
+
+                    <tr>
+                        <td>radial-gradient</td>
+                        <td>Створення радіального градієнта</td>
+                    </tr>
+
+                    <tr>
+                        <td>box-shadow</td>
+                        <td>Додавання тіні елементу</td>
+                    </tr>
+
+                    <tr>
+                        <td>transition</td>
+                        <td>Плавна зміна властивостей</td>
+                    </tr>
+
+                    <tr>
+                        <td>transform</td>
+                        <td>Переміщення, масштабування та обертання</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <!-- ФОРМА -->
+
+    <section id="feedback" class="section section-alt">
+
+        <div class="container">
+
+            <h2>Зворотний зв'язок</h2>
+
+            <p class="intro">
+                Поділіться своєю думкою про CSS-анімації та ефекти.
+            </p>
+
+            <form action="#" method="POST">
+
+                <div class="form-group">
+
+                    <label for="user_name">
+                        Ваше ім'я:
+                    </label>
+
+                    <input
+                        type="text"
+                        id="user_name"
+                        name="user_name"
+                        placeholder="Наприклад, Станіслав"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="user_email">
+                        Електронна пошта:
+                    </label>
+
+                    <input
+                        type="email"
+                        id="user_email"
+                        name="user_email"
+                        placeholder="example@gmail.com"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="topic">
+                        Оберіть тему:
+                    </label>
+
+                    <select id="topic" name="topic">
+
+                        <option value="" disabled selected>
+                            --- Оберіть варіант ---
+                        </option>
+
+                        <option value="animation">
+                            Анімації
+                        </option>
+
+                        <option value="transform">
+                            Трансформації
+                        </option>
+
+                        <option value="gradient">
+                            Градієнти
+                        </option>
+
+                        <option value="other">
+                            Інше
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">
+                        Ваше повідомлення:
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="4"
+                        placeholder="Напишіть свій відгук..."
+                    ></textarea>
+
+                </div>
+
+
+                <div class="checkbox-group">
+
+                    <input
+                        type="checkbox"
+                        id="terms"
+                        name="terms"
+                        required
+                    >
+
+                    <label for="terms">
+                        Я погоджуюсь на обробку персональних даних
+                    </label>
+
+                </div>
+
+
+                <button type="submit">
+                    Надіслати повідомлення
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer>
+
+    <p>
+        Сайт про CSS-анімації та трансформації
+    </p>
+
+    <p>
+        Автор: Прокопів Станіслав | Група: КІПЗс-25-1
+    </p>
+
+    <p>
+        Дисципліна: Основи web-розробки | 2026
+    </p>
+
+</footer>
+
+
+<a
+    href="#top"
+    class="back-to-top"
+    aria-label="Повернутися на початок сторінки"
+>
+    ↑
+</a>
+
+
+</body>
+</html>
