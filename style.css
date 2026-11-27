@@ -1,0 +1,961 @@
+/* =========================
+   ГЛОБАЛЬНЕ СКИДАННЯ
+   ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   ПЛАВНА НАВІГАЦІЯ
+   ========================= */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+
+/* =========================
+   ЗАГАЛЬНІ НАЛАШТУВАННЯ
+   ========================= */
+
+body {
+    background-color: #eef5e9;
+    font-family: Arial, sans-serif;
+    color: #263326;
+    line-height: 1.6;
+    padding-top: 70px;
+}
+
+
+/* =========================
+   HEADER
+   ========================= */
+
+.site-header {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    background: linear-gradient(
+        135deg,
+        #14532d 0%,
+        #166534 50%,
+        #15803d 100%
+    );
+
+    box-shadow:
+        0 4px 8px rgba(0, 0, 0, 0.25);
+
+    z-index: 1000;
+}
+
+
+.header-container {
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    padding: 15px 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* =========================
+   ЛОГОТИП
+   ========================= */
+
+.logo {
+    color: white;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    text-shadow:
+        0 2px 4px rgba(0, 0, 0, 0.35);
+
+    transition:
+        transform 0.3s ease,
+        color 0.3s ease;
+}
+
+
+.logo:hover {
+    transform: scale(1.05);
+
+    color: #bbf7d0;
+}
+
+
+/* =========================
+   НАВІГАЦІЯ
+   ========================= */
+
+.nav-menu {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    list-style: none;
+}
+
+
+.nav-menu a {
+    position: relative;
+
+    display: block;
+
+    color: white;
+
+    text-decoration: none;
+
+    padding: 8px 12px;
+
+    border-radius: 6px;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+
+.nav-menu a::after {
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+    bottom: 3px;
+
+    width: 0;
+    height: 2px;
+
+    background-color: #86efac;
+
+    transform: translateX(-50%);
+
+    transition: width 0.3s ease;
+}
+
+
+.nav-menu a:hover {
+    background-color: #166534;
+
+    color: #bbf7d0;
+
+    transform: translateY(-2px);
+
+    text-shadow:
+        0 0 8px rgba(34, 197, 94, 0.5);
+
+    box-shadow:
+        0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+.nav-menu a:hover::after {
+    width: 70%;
+}
+
+
+/* =========================
+   HERO
+   ========================= */
+
+.hero-section {
+    padding: 80px 20px;
+
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            135deg,
+            #14532d 0%,
+            #166534 50%,
+            #15803d 100%
+        );
+
+    box-shadow:
+        inset 0 -8px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+.container {
+    max-width: 1000px;
+
+    margin: 0 auto;
+}
+
+
+.hero-section h1 {
+    color: #ffffff;
+
+    font-size: 42px;
+
+    margin-bottom: 25px;
+
+    text-shadow:
+        0 2px 4px rgba(0, 0, 0, 0.35);
+}
+
+
+.hero-section .intro {
+    color: #ffffff;
+}
+
+
+/* =========================
+   ГОЛОВНЕ ЗОБРАЖЕННЯ
+   ========================= */
+
+.main-image {
+    display: block;
+
+    width: 100%;
+    max-width: 600px;
+
+    height: auto;
+
+    margin: 0 auto 25px;
+
+    border: 3px solid #bbf7d0;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 15px 25px rgba(0, 0, 0, 0.3);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+
+.main-image:hover {
+    transform: scale(1.03);
+
+    box-shadow:
+        0 20px 30px rgba(0, 0, 0, 0.4);
+}
+
+
+/* =========================
+   HERO КНОПКА
+   ========================= */
+
+.hero-button {
+    display: block;
+
+    width: max-content;
+
+    margin: 20px auto 0;
+
+    padding: 12px 25px;
+
+    color: white;
+
+    text-decoration: none;
+
+    background-image:
+        linear-gradient(
+            to right,
+            #166534,
+            #22c55e
+        );
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 5px 10px rgba(0, 0, 0, 0.25);
+
+    font-weight: bold;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background-color 0.3s ease;
+}
+
+
+.hero-button:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 15px -3px rgba(22, 101, 52, 0.35);
+}
+
+
+.hero-button:active {
+    transform: translateY(1px);
+}
+
+
+/* =========================
+   СЕКЦІЇ
+   ========================= */
+
+.section {
+    padding: 60px 20px;
+
+    background-color: white;
+}
+
+
+.section-alt {
+    background-color: #e2ebdf;
+}
+
+
+/* =========================
+   ЗАГОЛОВКИ
+   ========================= */
+
+h2 {
+    color: #304d30;
+
+    font-size: 30px;
+
+    margin-bottom: 25px;
+
+    text-shadow:
+        0 1px 2px rgba(0, 0, 0, 0.15);
+}
+
+
+h3 {
+    color: #304d30;
+
+    font-size: 22px;
+
+    margin-bottom: 10px;
+}
+
+
+p {
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   FLEXBOX КАРТКИ
+   ========================= */
+
+.cards {
+    display: flex;
+
+    gap: 20px;
+
+    justify-content: space-between;
+}
+
+
+.card {
+    position: relative;
+
+    flex: 1;
+
+    padding: 25px;
+
+    border: 2px solid #b8cbb5;
+
+    border-radius: 10px;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            #f0fdf4,
+            #dcfce7
+        );
+
+    box-shadow:
+        0 4px 6px -1px rgba(0, 0, 0, 0.1),
+        0 2px 4px -2px rgba(0, 0, 0, 0.06);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background-color 0.3s ease;
+}
+
+
+.card:hover {
+    transform:
+        translateY(-6px)
+        scale(1.015);
+
+    box-shadow:
+        0 20px 25px -5px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================
+   БЕЙДЖ
+   ========================= */
+
+.badge {
+    position: absolute;
+
+    top: -10px;
+    right: 15px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #166534,
+            #22c55e
+        );
+
+    color: white;
+
+    padding: 5px 12px;
+
+    border-radius: 15px;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    box-shadow:
+        0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+/* =========================
+   GRID ГАЛЕРЕЯ
+   ========================= */
+
+.grid-gallery {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+
+.gallery-item {
+    background-color: white;
+
+    padding: 15px;
+
+    border: 2px solid #b8cbb5;
+
+    border-radius: 8px;
+
+    text-align: center;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 4px 6px rgba(0, 0, 0, 0.1);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 15px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+.gallery-item img {
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 6px;
+
+    margin-bottom: 10px;
+
+    transition:
+        transform 0.4s ease-out;
+}
+
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+
+.gallery-item p {
+    margin: 0;
+
+    font-weight: bold;
+
+    color: #304d30;
+}
+
+
+/* =========================
+   ТРАНСФОРМАЦІЇ
+   ========================= */
+
+.transform-demo {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 30px;
+
+    margin-top: 40px;
+
+    flex-wrap: wrap;
+}
+
+
+.transform-box {
+    width: 160px;
+    height: 120px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+
+    font-weight: bold;
+
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #166534,
+            #22c55e
+        );
+
+    box-shadow:
+        0 8px 15px rgba(0, 0, 0, 0.2);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+
+.transform-box:hover {
+    transform:
+        translateY(-10px)
+        scale(1.08);
+
+    box-shadow:
+        0 20px 30px rgba(0, 0, 0, 0.25);
+}
+
+
+.second-box:hover {
+    transform:
+        scale(1.2);
+}
+
+
+.third-box:hover {
+    transform:
+        rotate(5deg)
+        scale(1.08);
+}
+
+
+/* =========================
+   ТАБЛИЦЯ
+   ========================= */
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    box-shadow:
+        0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+th,
+td {
+    border: 1px solid #8fa58b;
+
+    padding: 12px;
+
+    text-align: left;
+}
+
+
+th {
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #14532d,
+            #166534
+        );
+
+    text-shadow:
+        0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+
+tbody tr {
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+tbody tr:hover {
+    background-color: #dcfce7;
+
+    transform: scale(1.01);
+}
+
+
+/* =========================
+   ФОРМА
+   ========================= */
+
+form {
+    max-width: 600px;
+
+    margin: 0 auto;
+
+    padding: 30px;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            #f0fdf4,
+            #dcfce7
+        );
+
+    border: 1px solid #b8cbb5;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+
+form label {
+    display: block;
+
+    margin-bottom: 6px;
+
+    font-weight: 600;
+}
+
+
+form input[type="text"],
+form input[type="email"],
+form select,
+form textarea {
+    width: 100%;
+
+    padding: 10px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 6px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 16px;
+
+    background-color: white;
+
+    box-shadow:
+        inset 0 2px 4px rgba(0, 0, 0, 0.06);
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #22c55e;
+
+    outline: none;
+
+    box-shadow:
+        inset 0 2px 4px rgba(0, 0, 0, 0.06),
+        0 0 0 3px rgba(34, 197, 94, 0.2);
+
+    transform: translateY(-1px);
+}
+
+
+form textarea {
+    resize: vertical;
+}
+
+
+/* =========================
+   ЧЕКБОКС
+   ========================= */
+
+.checkbox-group {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 20px;
+}
+
+
+.checkbox-group input {
+    width: auto;
+}
+
+
+/* =========================
+   КНОПКА SUBMIT
+   ========================= */
+
+button[type="submit"] {
+    width: 100%;
+
+    padding: 12px 20px;
+
+    color: white;
+
+    background-image:
+        linear-gradient(
+            to right,
+            #166534,
+            #22c55e
+        );
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 5px 10px rgba(0, 0, 0, 0.2);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+
+button[type="submit"]:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 15px -3px rgba(22, 101, 52, 0.35);
+}
+
+
+button[type="submit"]:active {
+    transform: translateY(1px);
+}
+
+
+/* =========================
+   FOOTER
+   ========================= */
+
+footer {
+    padding: 25px;
+
+    color: white;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #14532d,
+            #166534,
+            #15803d
+        );
+
+    box-shadow:
+        0 -4px 10px rgba(0, 0, 0, 0.15);
+}
+
+
+footer p {
+    margin: 5px 0;
+}
+
+
+/* =========================
+   КНОПКА НАГОРУ
+   ========================= */
+
+.back-to-top {
+    position: fixed;
+
+    right: 25px;
+    bottom: 25px;
+
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 25px;
+
+    font-weight: bold;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #166534,
+            #22c55e
+        );
+
+    box-shadow:
+        0 5px 12px rgba(0, 0, 0, 0.3);
+
+    z-index: 999;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background-color 0.3s ease;
+}
+
+
+.back-to-top:hover {
+    transform:
+        translateY(-5px)
+        scale(1.1);
+
+    box-shadow:
+        0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+
+/* =========================
+   АДАПТИВНІСТЬ
+   ========================= */
+
+@media (max-width: 800px) {
+
+    .header-container {
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+
+    body {
+        padding-top: 110px;
+    }
+
+
+    .nav-menu {
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+
+    .cards {
+        flex-direction: column;
+    }
+
+
+    .grid-gallery {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .grid-gallery {
+        grid-template-columns: 1fr;
+    }
+
+
+    .hero-section h1 {
+        font-size: 30px;
+    }
+
+
+    h2 {
+        font-size: 25px;
+    }
+
+
+    .nav-menu {
+        gap: 3px;
+    }
+
+
+    .nav-menu a {
+        padding: 6px 8px;
+
+        font-size: 14px;
+    }
+
+
+    form {
+        padding: 20px;
+    }
+
+
+    .transform-demo {
+        flex-direction: column;
+    }
+
+}
